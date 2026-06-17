@@ -1,0 +1,86 @@
+/*
+SPACING SYSTEM (px)
+2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+
+FONT SIZE SYSTEM (px)
+10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
+*/
+/* MAIN COLOR #087f5b 
+ #343a40
+  GREY 
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ------------------------ */
+/* GENERAL STYLES */
+/* ------------------------ */
+body {
+  font-family: "Inter", sans-serif;
+  color: #343a40;
+  background-color: rgba(250, 235, 215, 0.146);
+}
+.main-container {
+  width: 675px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+}
+/* GRID LAYOUT */
+.container {
+  padding: 12px 24px;
+  background-color: #fff;
+  border-top: 4px solid rgb(44, 160, 160);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-rows: auto auto 1fr;
+  row-gap: 20px;
+  column-gap: 20px;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0px 0px 10px #00000026;
+}
+h3 {
+  font-size: 26px;
+  color: rgb(44, 160, 160);
+}
+.s-no {
+  grid-column: 1/2;
+  grid-row: 1/-1;
+}
+
+.d-icon {
+  grid-column: 3/4;
+  grid-row: 1/-1;
+  padding-top: 5px;
+  align-self: start;
+}
+.list {
+  margin-left: 14px;
+}
+/* TYPOGRAPHY */
+.ans {
+  line-height: 24px;
+}
+/* FLEX ON UNORDERED LIST */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: #00000054;
+  letter-spacing: -0.3px;
+}
+/* HOVER ON DROPDOWN */
+.icon:hover {
+  border-radius: 50%;
+  background-color: #898b8b31;
+  box-shadow: 0px 0px 8px 0px #797c7ca8;
+}
+.icon:active {
+  background-color: #898b8b23;
+  box-shadow: none;
+}

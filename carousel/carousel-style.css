@@ -1,0 +1,113 @@
+/*
+SPACING SYSTEM (px)
+2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+
+FONT SIZE SYSTEM (px)
+10 / 12 / 14 / 16 / 18 / 20 / 24 / 30 / 36 / 44 / 52 / 62 / 74 / 86 / 98
+*/
+/* MAIN COLOR #087f5b 
+ #343a40
+  GREY 
+*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ------------------------ */
+/* GENERAL STYLES */
+/* ------------------------ */
+body {
+  font-family: "Inter", sans-serif;
+
+  background-color: antiquewhite;
+}
+.main-container {
+  width: 750px;
+  margin: 80px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.container {
+  background-color: #90c7ad;
+  padding-left: 78px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.308);
+  gap: 64px;
+  position: relative;
+  border-radius: 20px;
+}
+
+/* FOR SLIDE BUTTON BY ABSOLUTE POSITION */
+.slide-icon {
+  width: 40px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0px 15px rgba(0, 0, 0, 0.258);
+  position: absolute;
+}
+/* MAKING HALF SLIDE BUTTON OUTSIDE */
+.left {
+  left: 0px;
+  transform: translate(-50%, 0);
+}
+.right {
+  right: 0;
+  transform: translate(50%, 0);
+}
+/* 
+    HOVER EFFECT ON SLIDE
+*/
+.slide-icon:hover {
+  cursor: pointer;
+  background-color: #d4d3d3;
+}
+.slide-icon:active {
+  box-shadow: none;
+  background-color: #bab9b9;
+}
+
+/* 
+    POINT ICON
+ */
+
+.point {
+  width: 84px;
+  display: flex;
+  stroke: #009100;
+  cursor: pointer;
+}
+.p1 {
+  fill: #009100;
+}
+
+/* ALLIGNMENT OF CONTENT */
+blockquote {
+  display: flex;
+  flex-direction: column;
+
+  gap: 32px;
+}
+.content {
+  margin-right: 20px;
+}
+.image {
+  transform: scale(1.4);
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.258);
+}
+/* COLOR & TYPOGRAPHY */
+
+.thoght {
+  color: #f0faeb;
+  font-size: 18px;
+  line-height: 24px;
+}
+.personal-detail {
+  color: #dcf8ce;
+  line-height: 18px;
+}
